@@ -10,20 +10,26 @@
 window.PORTRAIT_SETTINGS = {
   // Eye centres and sizes, used for blinking and eyes that follow the cursor.
   eyes: [
-    { x: 0.40, y: 0.36, w: 0.07, h: 0.04 },
-    { x: 0.56, y: 0.36, w: 0.07, h: 0.04 }
+    { x: 0.47, y: 0.345, w: 0.065, h: 0.038 },
+    { x: 0.59, y: 0.345, w: 0.065, h: 0.038 }
   ],
   // Rough face oval (centre and half-size). Dark areas outside it are treated as hair.
-  face: { x: 0.48, y: 0.45, w: 0.16, h: 0.28 },
+  face: { x: 0.53, y: 0.47, w: 0.20, h: 0.31 },
   // Which way the wind blows the hair: x 1 = to the right, -1 = to the left; y -0.2 = slightly up.
-  wind: { x: 1, y: -0.2 },
+  wind: { x: 1, y: -0.12 },
   // Optional: dark clothing areas (polygons) so they breathe instead of blowing like hair.
   // Example: [[[0.05, 0.88], [0.20, 0.87], [0.25, 1.0], [0.05, 1.0]]]
-  body: [],
+  body: [
+    [[0.05, 0.58], [0.78, 0.55], [0.82, 1.0], [0.02, 1.0]]
+  ],
   // Optional: if a hand is visible, its outline (polygon)...
-  hand: [],
+  hand: [[0.30, 0.82], [0.40, 0.78], [0.51, 0.82], [0.58, 0.91], [0.48, 0.96], [0.34, 0.94]],
   // ...and each finger as a line from knuckle to fingertip, e.g. [[0.23, 0.55], [0.26, 0.49], [0.29, 0.46]]
-  fingers: []
+  fingers: [
+    [[0.42, 0.88], [0.48, 0.84], [0.53, 0.82]],
+    [[0.43, 0.91], [0.50, 0.88], [0.56, 0.85]],
+    [[0.39, 0.93], [0.46, 0.91], [0.52, 0.89]]
+  ]
 };
 
 window.PORTRAIT_SRC = "";   // filled in by my-portrait.js (your photo stays on your computer)
